@@ -1,0 +1,25 @@
+.labels{
+    color:#A7ECF3;
+    margin-bottom:20px;
+    font-size:30px;
+}
+.box{
+    display:grid;
+    
+}
+.heading{
+    color:#A7ECF3;
+    font-size:40px;
+}
+.input{
+    width:500px;
+}
+.button{
+    width:100px;
+    height:30px;
+    margin-top:20px;
+    
+}
+.link{
+    color:white;
+}
